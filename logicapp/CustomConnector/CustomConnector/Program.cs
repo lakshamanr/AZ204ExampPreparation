@@ -15,17 +15,16 @@ namespace CustomConnector
             builder.Services.AddSwaggerGen();
 
             var app = builder.Build();
-
-            // Configure the HTTP request pipeline.
-            if (app.Environment.IsDevelopment())
-            {
-              
-            }
-            app.UseSwagger();
-            app.UseSwaggerUI();
+           
+            app.UseSwagger(x=>x.SerializeAsV2=true);
+            app.UseSwaggerUI(ui =>
+                                 ui.SwaggerEndpoint("/swagger/v1/swagger.json", "My API v1")
+                             );
             app.UseHttpsRedirection();
 
             app.UseAuthorization();
+
+            app.MapGet("/", () => Results.Redirect("/swagger")).ExcludeFromDescription();
 
 
             app.MapControllers();

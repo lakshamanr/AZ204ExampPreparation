@@ -6,3 +6,16 @@
 /logicapp/CustomConnector/CustomConnector/.vs/CustomConnector
 /logicapp/CustomConnector/CustomConnector/bin
 /logicapp/CustomConnector/CustomConnector/obj
+/EventHub/EventHub/.vs/EventHub
+/EventHub/EventHub/EventHubConsumer-1/obj
+/EventHub/EventHub/EventHubConsumer-2/obj
+/EventHub/EventHub/EventHubProducer/obj
+/EventHub/EventHub/.vs/CopilotSnapshots/1329C1AE2915B94586FFA99D464859FC
+/EventHub/EventHub/Common/bin/Debug/net8.0
+/EventHub/EventHub/Common/obj
+/EventHub/EventHub/EventHubConsumer-1/bin/Debug/net8.0
+/EventHub/EventHub/EventHubConsumer-2/bin/Debug/net8.0
+/EventHub/EventHub/EventHubProducer/bin/Debug/net8.0
+/EventHub/EventHub/EventHubProducer-2/bin/Debug/net8.0
+/EventHub/EventHub/EventHubProducer-2/obj/Debug/net8.0
+/EventHub/EventHub/EventHubProducer-2/obj
