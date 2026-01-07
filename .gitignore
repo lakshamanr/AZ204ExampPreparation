@@ -3,3 +3,6 @@
 ################################################################################
 
 /.vs
+/logicapp/CustomConnector/CustomConnector/.vs/CustomConnector
+/logicapp/CustomConnector/CustomConnector/bin
+/logicapp/CustomConnector/CustomConnector/obj
